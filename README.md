@@ -1,2 +1,5 @@
-# python-practice
-My first python programming practice and projects
+name= input("enter your name :venkateswarlu")
+age=int(input("enter yourage:20")
+print(welcome",venkateswarlu")
+print("your age",20)
+print(after 5 years:,20+5)
